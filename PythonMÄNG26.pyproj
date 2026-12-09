@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>ccbfc339-1dad-4e4c-b722-805eca7d75ac</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>PythonMÄNG26.py</StartupFile>
+    <StartupFile>Töö_3_3.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,6 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Töö_3_3.py" />
     <Compile Include="PythonMÄNG26.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />

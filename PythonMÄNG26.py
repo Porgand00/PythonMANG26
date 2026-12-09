@@ -1,9 +1,9 @@
 
 import random
-import time
+import time #aeg
 
-valikud = ["🍑", "🥝", "🍉", "🥥", "🍋", "🍐", "🍋‍🟩"]
-rida = []
+valikud = ["🍑", "🥝", "🍉", "🥥", "🍋", "🍐" ] #valikud
+rida = [] 
 tase = 0
 
 while True:
@@ -11,10 +11,14 @@ while True:
     rida.append(uus)
     
     print("Jäta meelde:", " ".join(rida))
-    time.sleep(3)
+    time.sleep(3) #aeg
     print("\n" * 40)
     
-    vastus = input("Sisesta õiges järjekorras puuviljad: ")
+    vastus = input("Sisesta õiges järjekorras puuviljad või peata programm sõnaga stop: ")
+
+    if vastus.lower() == "stop":
+        print("Lõppetasid mängu.")
+        break
     
     if vastus.replace(" ", "") == "".join(rida):
         print("Õige!")
@@ -25,3 +29,4 @@ while True:
         print("Õige rida oli:", " ".join(rida))
         print("Läbisid taseme:", tase)
         break
+  
